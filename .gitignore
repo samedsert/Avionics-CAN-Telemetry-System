@@ -1,0 +1,35 @@
+# STM32CubeIDE / Eclipse build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# KiCad temporary, backup, and lock files
+*-backups/
+*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+sym-lib-cache
+*.xml
+~*
+
+# Arduino / ESP32 build artifacts
+build/
+*.ino.bin
+*.ino.elf
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.settings/
